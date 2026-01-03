@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>FreshMart Grocery Store</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            color: #333;
+        }
+
+        header {
+            background-color: #2e8b57;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #1f6f43;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            padding: 20px;
+            margin: 20px;
+            background-color: white;
+            border-radius: 6px;
+        }
+
+        h2 {
+            color: #2e8b57;
+        }
+
+        ul, ol {
+            padding-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table, th, td {
+            border: 1px solid #ccc;
+        }
+
+        th {
+            background-color: #e8f5ee;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: center;
+        }
+
+        img, video {
+            display: block;
+            margin: 10px auto;
+            border-radius: 6px;
+        }
+
+        iframe {
+            display: block;
+            margin: auto;
+            border-radius: 6px;
+            border: none;
+        }
+
+        form {
+            max-width: 400px;
+            margin: auto;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+
+        button {
+            background-color: #2e8b57;
+            color: white;
+            border: none;
+            padding: 10px;
+            width: 100%;
+            cursor: pointer;
+            font-size: 16px;
+            border-radius: 4px;
+        }
+
+        button:hover {
+            background-color: #256f46;
+        }
+
+        footer {
+            background-color: #1f6f43;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .highlight {
+            color: #d9534f;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>FreshMart Grocery Store</h1>
+    <p>Your daily needs at one place</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#products">Products</a>
+    <a href="#price">Price List</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Our Shop</h2>
+    <p>
+        FreshMart Grocery Store provides fresh vegetables, fruits, dairy products,
+        and daily essentials at <span class="highlight">affordable prices</span>.
+    </p>
+
+    <h3>Why Choose Us?</h3>
+    <ul>
+        <li>Fresh and quality products</li>
+        <li>Affordable pricing</li>
+        <li>Friendly customer service</li>
+        <li>Fast home delivery</li>
+    </ul>
+</section>
+
+<section id="products">
+    <h2>Available Products</h2>
+    <ol>
+        <li>Vegetables</li>
+        <li>Fruits</li>
+        <li>Milk & Dairy</li>
+        <li>Rice & Pulses</li>
+        <li>Snacks</li>
+    </ol>
+</section>
+
+<section id="price">
+    <h2>Price List</h2>
+    <table>
+        <tr>
+            <th>Product</th>
+            <th>Quantity</th>
+            <th>Price (₹)</th>
+        </tr>
+        <tr>
+            <td>Rice</td>
+            <td>1 Kg</td>
+            <td>60</td>
+        </tr>
+        <tr>
+            <td>Milk</td>
+            <td>1 Liter</td>
+            <td>50</td>
+        </tr>
+        <tr>
+            <td>Apple</td>
+            <td>1 Kg</td>
+            <td>120</td>
+        </tr>
+    </table>
+</section>
+
+<section>
+    <h2>Shop View</h2>
+    <img src="https://via.placeholder.com/400x250" alt="Shop Image">
+    <video width="400" controls>
+        <source src="sample-video.mp4" type="video/mp4">
+    </video>
+</section>
+
+<section>
+    <h2>Our Location</h2>
+    <iframe src="https://www.google.com/maps" width="400" height="250"></iframe>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <form onsubmit="return showMessage()">
+        <label>Name</label>
+        <input type="text" id="name" required>
+
+        <label>Email</label>
+        <input type="email" required>
+
+        <label>Message</label>
+        <textarea rows="4" required></textarea>
+
+        <button type="submit">Submit</button>
+    </form>
+    <p id="response" style="text-align:center; margin-top:10px;"></p>
+</section>
+
+<footer>
+    <p>© 2025 FreshMart Grocery Store</p>
+    <p>Contact: 9876543210</p>
+</footer>
+
+<script>
+    function showMessage() {
+        var name = document.getElementById("name").value;
+        document.getElementById("response").innerText =
+            "Thank you, " + name + "! We will contact you soon.";
+        return false;
+    }
+</script>
+
+</body>
+</html>
